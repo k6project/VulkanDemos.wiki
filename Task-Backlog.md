@@ -1,5 +1,3 @@
-#VulkanDemos task backlog
-
 ###Upload of data to GPU
 
 Following steps should be taken on a separate thread:
