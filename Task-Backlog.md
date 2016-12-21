@@ -1,5 +1,7 @@
 ###Upload of data to GPU
 
+General ideas: Uploading data which is not used yet (for example, vertex data for newly-loaded meshes), can be carried out out-of-sync with rendering (using a dedicated command queue).
+
 Following steps should be taken on a separate thread:
 
 1. Create and fill data buffers in main memory (write values to uniform structure or to vertices array);
