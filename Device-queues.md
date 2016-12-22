@@ -1,12 +1,13 @@
 Whenever we need a VK::Device, we submit VK::DeviceRequest to VK::Instance. Among other things, this object contains data on device queues we would like to create.
 
 Current implementation of the framework is limited to having one queue per queue functional purpose. Those purposes are exposed as QueueID enum:
-
-    enum QueueID 
-    {
-        GRAPHICS_QUEUE, // Queue for rendering commands
-        PRESENT_QUEUE,  // Queue for submitting swap chain images to present
-        COMPUTE_QUEUE,  // Queue for compute commands
-        TRANSFER_QUEUE, // Queue for data transfer commands
-        NUM_QUEUES      // Max. amount of device queues     
-    };
+```cpp
+enum QueueID 
+{
+    GRAPHICS_QUEUE, // Queue for rendering commands
+    PRESENT_QUEUE,  // Queue for submitting swap chain images to present
+    COMPUTE_QUEUE,  // Queue for compute commands
+    TRANSFER_QUEUE, // Queue for data transfer commands
+    NUM_QUEUES      // Max. amount of device queues     
+};
+```
