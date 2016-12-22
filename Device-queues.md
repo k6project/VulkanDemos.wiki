@@ -2,7 +2,7 @@ Whenever we need a VK::Device, we submit VK::DeviceRequest to VK::Instance. Amon
 
 Current implementation of the framework is limited to having one queue per queue functional purpose. Those purposes are exposed as QueueID enum:
 ```cpp
-enum QueueID 
+enum QueueID : std::uint32_t
 {
     GRAPHICS_QUEUE, // Queue for rendering commands
     PRESENT_QUEUE,  // Queue for submitting swap chain images to present
