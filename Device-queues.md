@@ -23,4 +23,4 @@ enum QueueRequest : std::int32_t
 Index in the Queues array of VK::DeviceRequest corresponds to QueueID value, and the value of the item means the following:
 * QUEUE_DONT_CREATE: queue at this index should not be created, and its handle should be set to VK_NULL_HANDLE;
 * QUEUE_ANY_COMPATIBLE: this queue is needed to be created, but it is not required to be distinct - if there is another queue which is capable of that task, it should be re-used (otherwise, creation of a distinct queue should be attempted). If the queue, after all, was not created, this would NOT mean error (for example, some mobile chips have not transfer-capable queues, while desktop chips mostly do - for the sake of robustness we should be able to carry on even if we failed to acquire transfer queue);
-* QUEUE_DEDICATED: this queue is always distinct, no matter of other queues capabilities.
+* QUEUE_DEDICATED: this queue is always distinct, no matter of other queues capabilities. If, by any means, queue was not created, this would result in error.
