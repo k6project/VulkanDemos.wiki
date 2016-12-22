@@ -11,3 +11,4 @@ enum QueueID : std::uint32_t
     NUM_QUEUES      // Max. amount of device queues     
 };
 ```
+Accordingly, VK::DeviceRequest structure contains an array Queues of size NUM_QUEUES
